@@ -1,0 +1,20 @@
+{
+  "name": "mastra-once",
+  "version": "0.1.0",
+  "description": "Run an approved Mastra tool call at most once, even when two servers approve it together.",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js"],
+  "license": "MIT",
+  "author": "Prithvi Krishnan",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "race": "node demo/race.js 30 && node demo/race.js 30 guard"
+  },
+  "devDependencies": {
+    "@mastra/core": "1.91.0",
+    "@mastra/redis": "1.5.0",
+    "redis": "6.4.0",
+    "zod": "4.6.7"
+  }
+}
