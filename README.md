@@ -1,8 +1,8 @@
 # mastra-once
 
-[![Demo of two servers approving one refund, first running it twice and then once with mastra-once](docs/demo.gif)](docs/demo.mp4)
+[![Demo of two servers approving one refund, first running it twice and then once with mastra-once](docs/demo.webp)](https://cdn.jsdelivr.net/gh/prithsk/mastra-once@fef3a8853e/docs/demo.mp4)
 
-[Watch the demo with sound](docs/demo.mp4). Music by Sascha Ende from [ende.app](https://ende.app/en), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I trimmed it for length.
+[Watch the demo with sound](https://cdn.jsdelivr.net/gh/prithsk/mastra-once@fef3a8853e/docs/demo.mp4). Music by Sascha Ende from [ende.app](https://ende.app/en), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I trimmed it for length.
 
 Run an approved Mastra tool call at most once, even when two servers approve it at the same moment.
 
